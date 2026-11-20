@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#0b0f1a" />
+    <link rel="icon" href="#" />
+    <title>Órbitas</title>
+    <script type="module" crossorigin src="./assets/index-D1iRRNT6.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/cena-posicoes-C5cAt--K.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C60Ia3bX.css">
+      <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <!-- Ordem do DOM = ordem de foco (especificação da tela, seção l). Os textos são escritos por src/tela/app.ts a partir de textos.ts. -->
+    <main id="app">
+      <header id="topo">
+        <h1 class="so-leitor" id="titulo"></h1>
+        <p id="topo-data"><time id="data-modelo"></time></p>
+        <p id="topo-velocidade"></p>
+      </header>
+      <div id="palco" tabindex="0" role="application">
+        <div id="faixa">
+          <p id="escala-rotulo"></p>
+          <p id="aproximadas"></p>
+          <p id="marcador-aviso" hidden></p>
+          <p id="aviso" hidden></p>
+        </div>
+        <div id="rotulos"></div>
+        <p id="palco-aviso" hidden></p>
+        <button id="recarregar" type="button" hidden></button>
+        <p id="palco-instrucoes" class="so-leitor"></p>
+      </div>
+      <dialog id="painel-astro" aria-labelledby="painel-titulo">
+        <h2 id="painel-titulo" tabindex="-1"></h2>
+        <p id="painel-tipo"></p>
+        <p id="painel-distancia"></p>
+        <p id="painel-marca" hidden></p>
+        <button id="painel-fechar" type="button"></button>
+      </dialog>
+      <div id="controles"></div>
+      <section id="lista" aria-labelledby="lista-titulo" data-aberta="false">
+        <div id="lista-cabecalho">
+          <h2 id="lista-titulo"></h2>
+          <button id="lista-fechar" type="button"></button>
+        </div>
+        <ul id="lista-astros"></ul>
+      </section>
+      <div id="anuncios" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
+      <noscript><p id="sem-js">O modelo precisa de JavaScript ligado.</p></noscript>
+    </main>
+  </body>
+</html>
