@@ -1,0 +1,1 @@
+import{t as e}from"./textos-bQRGf-0M.js";var t={"previa.marca":`Prévia · build {commit}`};function n(n,r){return e(t[n],r)}function r(e,t){let r=document.createElement(`p`);r.id=`previa-marca`,r.textContent=n(`previa.marca`,{commit:t}),e.append(r)}export{r as marcarPrevia};

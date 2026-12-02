@@ -10,9 +10,11 @@
     <meta name="theme-color" content="#0b0f1a" />
     <link rel="icon" href="#" />
     <title>Órbitas</title>
-    <script type="module" crossorigin src="./assets/index-D1iRRNT6.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/cena-posicoes-C5cAt--K.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C60Ia3bX.css">
+    <script type="module" crossorigin src="./assets/index-tUTAfmo0.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/efemerides-4vT48vQ4.js">
+    <link rel="modulepreload" crossorigin href="./assets/textos-bQRGf-0M.js">
+    <link rel="modulepreload" crossorigin href="./assets/camera-regras-Cmlmx_fi.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-zbGUPAju.css">
       <meta name="robots" content="noindex" />
   </head>
   <body>
@@ -26,7 +28,7 @@
       <div id="palco" tabindex="0" role="application">
         <div id="faixa">
           <p id="escala-rotulo"></p>
-          <p id="aproximadas"></p>
+          <button id="aproximadas" type="button"></button>
           <p id="marcador-aviso" hidden></p>
           <p id="aviso" hidden></p>
         </div>
@@ -51,6 +53,13 @@
         <ul id="lista-astros"></ul>
       </section>
       <div id="anuncios" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
+      <dialog id="sobre" aria-labelledby="sobre-titulo">
+        <div id="sobre-cabecalho">
+          <h2 id="sobre-titulo" tabindex="-1"></h2>
+          <button id="sobre-fechar" type="button"></button>
+        </div>
+        <div id="sobre-conteudo"></div>
+      </dialog>
       <noscript><p id="sem-js">O modelo precisa de JavaScript ligado.</p></noscript>
     </main>
   </body>
